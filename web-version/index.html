@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Custom URL Shortener</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+
+    <div class="header">
+  <h1>EasyURL</h1>
+  <p class="subtitle">Custom URL Shortener</p>
+</div>
+
+    <div class="cards">
+
+  
+      <div class="card">
+        <h3>1. Shorten a new URL</h3>
+        <input id="urlInput" placeholder="Enter URL">
+        <button onclick="shortenUrl()">Shorten URL</button>
+        <div id="result"></div>
+      </div>
+
+      <div class="card">
+        <h3>2. Access URL using short code</h3>
+        <input id="codeInput" placeholder="Enter short code">
+        <button onclick="visitUrl()">Access URL</button>
+        <div id="redirectResult"></div>
+      </div>
+
+      <div class="card">
+        <h3>3. Show analytics</h3>
+        <button onclick="showAnalytics()">Show Analytics</button>
+        <div id="analytics"></div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
