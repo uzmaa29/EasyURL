@@ -1,9 +1,7 @@
 # EasyURL
+A beginner-friendly URL shortener with Python CLI and Web UI implementation.
 
-EasyURL is a simple custom URL shortener built to understand how URL hashing,
-redirection, and basic analytics work.
-
-This project was first implemented using **Python** (CLI-based) to design the
+This was first implemented using **Python** (CLI-based) to design the
 core logic. The same logic was then recreated using **JavaScript** and connected
 to a web interface using **HTML and CSS**.
 
@@ -28,7 +26,11 @@ EasyURL <br>
 │   ├── index.html <br>
 │   ├── style.css <br>
 │   └── script.js <br>
+├── screenshots/ <br>
+│ ├── python.png <br>
+│ └── webpage.png <br>
 └── README.md <br>
+
 
 ---
 
@@ -41,6 +43,7 @@ The Python version runs in the terminal and allows you to:
 - View basic analytics
 
 This version was created first to focus on understanding the core logic.
+
 ![Python CLI](screenshots/python.png)
 
 ---
@@ -58,10 +61,17 @@ Note: Data is stored in-memory and resets on page refresh.
 ![Web UI](screenshots/webpage.png)
 
 ---
-## Live Web Demo
 
-Web Version:
-https://uzmaa29.github.io/EasyURL/web-version/
+## How to Run
+
+### Python Version
+cd python-version <br>
+python url_shortener.py <br>
+
+### Web Version / Live Web Demo
+Open web-version/index.html  
+OR  
+Visit https://uzmaa29.github.io/EasyURL/web-version/
 
 ---
 
