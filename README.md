@@ -41,6 +41,7 @@ The Python version runs in the terminal and allows you to:
 - View basic analytics
 
 This version was created first to focus on understanding the core logic.
+![Python CLI](screenshots/python.png)
 
 ---
 
@@ -53,6 +54,8 @@ The web version uses the **same logic**, rewritten in JavaScript, and provides:
 - A clean and responsive UI built with HTML & CSS
 
 Note: Data is stored in-memory and resets on page refresh.
+
+![Web UI](screenshots/webpage.png)
 
 ---
 ## Live Web Demo
