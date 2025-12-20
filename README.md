@@ -9,6 +9,17 @@ to a web interface using **HTML and CSS**.
 
 ---
 
+## Features
+
+- Generate short codes for long URLs
+- Redirect using short codes
+- Track visit count (analytics)
+- Two implementations:
+  - Python (CLI-based)
+  - Web (HTML, CSS, JavaScript)
+    
+---
+
 ##  Repository Structure
 EasyURL <br>
 ├── python-version <br>
@@ -21,7 +32,7 @@ EasyURL <br>
 
 ---
 
-## 🐍 Python Version (CLI)
+## Python Version (CLI)
 
 The Python version runs in the terminal and allows you to:
 - Shorten a URL using hashing
@@ -45,12 +56,6 @@ Note: Data is stored in-memory and resets on page refresh.
 
 ---
 
-## Live Demo
-
-You can view the deployed web version here:  
-👉 *(GitHub Pages link will go here)*
-
----
 
 ## Technologies Used
 
