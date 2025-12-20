@@ -55,7 +55,12 @@ The web version uses the **same logic**, rewritten in JavaScript, and provides:
 Note: Data is stored in-memory and resets on page refresh.
 
 ---
+## Live Web Demo
 
+Web Version:
+https://uzmaa29.github.io/EasyURL/web-version/
+
+---
 
 ## Technologies Used
 
